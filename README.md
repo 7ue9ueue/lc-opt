@@ -129,3 +129,18 @@ python3 tools/judge.py bench many_aplusb old.cpp new.cpp
 
 `bundle.py` writes `main.cpp`. `test` runs every official test with the official checker.
 `bench` times two versions in the same run; a ratio below 1 means the new one is faster.
+
+## License and citation
+
+MIT ([`LICENSE`](LICENSE)): use, change and ship it freely, keeping the copyright notice. If lc-opt helps your
+research, please cite it: GitHub's "Cite this repository" button gives BibTeX and APA from
+[`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@software{lc-opt,
+  author = {Wu, Shangtong},
+  title  = {lc-opt: fast solutions to Library Checker problems},
+  url    = {https://github.com/7ue9ueue/lc-opt},
+  year   = {2026}
+}
+```

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use lc-opt in your work, please cite it as below."
+type: software
+title: "lc-opt: fast solutions to Library Checker problems"
+abstract: >-
+  Solutions to the Library Checker (judge.yosupo.jp) problems, written by AI
+  agents and made as fast as possible, with the shared library they use
+  (NTT, polynomials, multi-modular arithmetic).
+authors:
+  - family-names: Wu
+    given-names: Shangtong
+repository-code: "https://github.com/7ue9ueue/lc-opt"
+license: MIT
+keywords:
+  - competitive programming
+  - Library Checker
+  - number theoretic transform
+  - polynomials
+  - SIMD
+  - C++
